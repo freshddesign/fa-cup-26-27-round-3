@@ -1,0 +1,1902 @@
+{
+ "league": {
+  "name": "FA Cup",
+  "round": "Third round",
+  "season": "2026/27"
+ },
+ "divisions": {
+  "1": {
+   "name": "Premier League",
+   "short": "PL"
+  },
+  "2": {
+   "name": "Championship",
+   "short": "Champ"
+  },
+  "3": {
+   "name": "League One",
+   "short": "L1"
+  },
+  "4": {
+   "name": "League Two",
+   "short": "L2"
+  },
+  "5": {
+   "name": "National League",
+   "short": "NL"
+  }
+ },
+ "teams": {
+  "ARS": {
+   "name": "Arsenal",
+   "div": 1,
+   "color": "#EF0107",
+   "venue": "Emirates Stadium",
+   "city": "London",
+   "lat": 51.555,
+   "lng": -0.1083,
+   "feed": "Arsenal"
+  },
+  "AVL": {
+   "name": "Aston Villa",
+   "div": 1,
+   "color": "#670E36",
+   "venue": "Villa Park",
+   "city": "Birmingham",
+   "lat": 52.5092,
+   "lng": -1.8847,
+   "feed": "Aston Villa"
+  },
+  "BOU": {
+   "name": "Bournemouth",
+   "div": 1,
+   "color": "#DA291C",
+   "venue": "Vitality Stadium",
+   "city": "Bournemouth",
+   "lat": 50.7353,
+   "lng": -1.8383,
+   "feed": "AFC Bournemouth"
+  },
+  "BRE": {
+   "name": "Brentford",
+   "div": 1,
+   "color": "#E30613",
+   "venue": "Gtech Community Stadium",
+   "city": "London",
+   "lat": 51.4908,
+   "lng": -0.2886,
+   "feed": "Brentford"
+  },
+  "BHA": {
+   "name": "Brighton",
+   "div": 1,
+   "color": "#0057B8",
+   "venue": "Amex Stadium",
+   "city": "Brighton",
+   "lat": 50.8618,
+   "lng": -0.0833,
+   "feed": "Brighton & Hove Albion"
+  },
+  "CHE": {
+   "name": "Chelsea",
+   "div": 1,
+   "color": "#034694",
+   "venue": "Stamford Bridge",
+   "city": "London",
+   "lat": 51.4817,
+   "lng": -0.1911,
+   "feed": "Chelsea"
+  },
+  "COV": {
+   "name": "Coventry City",
+   "div": 1,
+   "color": "#59CBE8",
+   "venue": "Coventry Building Society Arena",
+   "city": "Coventry",
+   "lat": 52.4481,
+   "lng": -1.4956,
+   "feed": "Coventry City"
+  },
+  "CRY": {
+   "name": "Crystal Palace",
+   "div": 1,
+   "color": "#1B458F",
+   "venue": "Selhurst Park",
+   "city": "London",
+   "lat": 51.3983,
+   "lng": -0.0856,
+   "feed": "Crystal Palace"
+  },
+  "EVE": {
+   "name": "Everton",
+   "div": 1,
+   "color": "#003399",
+   "venue": "Hill Dickinson Stadium",
+   "city": "Liverpool",
+   "lat": 53.4251,
+   "lng": -3.0028,
+   "feed": "Everton"
+  },
+  "FUL": {
+   "name": "Fulham",
+   "div": 1,
+   "color": "#FFFFFF",
+   "venue": "Craven Cottage",
+   "city": "London",
+   "lat": 51.475,
+   "lng": -0.2217,
+   "feed": "Fulham"
+  },
+  "HUL": {
+   "name": "Hull City",
+   "div": 1,
+   "color": "#F5A12D",
+   "venue": "MKM Stadium",
+   "city": "Hull",
+   "lat": 53.7461,
+   "lng": -0.3678,
+   "feed": "Hull City"
+  },
+  "IPS": {
+   "name": "Ipswich Town",
+   "div": 1,
+   "color": "#3A64A3",
+   "venue": "Portman Road",
+   "city": "Ipswich",
+   "lat": 52.055,
+   "lng": 1.1453,
+   "feed": "Ipswich Town"
+  },
+  "LEE": {
+   "name": "Leeds United",
+   "div": 1,
+   "color": "#FFCD00",
+   "venue": "Elland Road",
+   "city": "Leeds",
+   "lat": 53.7778,
+   "lng": -1.5722,
+   "feed": "Leeds United"
+  },
+  "LIV": {
+   "name": "Liverpool",
+   "div": 1,
+   "color": "#C8102E",
+   "venue": "Anfield",
+   "city": "Liverpool",
+   "lat": 53.4308,
+   "lng": -2.9608,
+   "feed": "Liverpool"
+  },
+  "MCI": {
+   "name": "Manchester City",
+   "div": 1,
+   "color": "#6CABDD",
+   "venue": "Etihad Stadium",
+   "city": "Manchester",
+   "lat": 53.4831,
+   "lng": -2.2004,
+   "feed": "Manchester City"
+  },
+  "MUN": {
+   "name": "Manchester United",
+   "div": 1,
+   "color": "#DA291C",
+   "venue": "Old Trafford",
+   "city": "Manchester",
+   "lat": 53.4631,
+   "lng": -2.2914,
+   "feed": "Manchester United"
+  },
+  "NEW": {
+   "name": "Newcastle United",
+   "div": 1,
+   "color": "#241F20",
+   "venue": "St James' Park",
+   "city": "Newcastle upon Tyne",
+   "lat": 54.9756,
+   "lng": -1.6217,
+   "feed": "Newcastle United"
+  },
+  "NFO": {
+   "name": "Nottingham Forest",
+   "div": 1,
+   "color": "#DD0000",
+   "venue": "City Ground",
+   "city": "Nottingham",
+   "lat": 52.94,
+   "lng": -1.1328,
+   "feed": "Nottingham Forest"
+  },
+  "SUN": {
+   "name": "Sunderland",
+   "div": 1,
+   "color": "#EB172B",
+   "venue": "Stadium of Light",
+   "city": "Sunderland",
+   "lat": 54.9144,
+   "lng": -1.3882,
+   "feed": "Sunderland"
+  },
+  "TOT": {
+   "name": "Tottenham Hotspur",
+   "div": 1,
+   "color": "#132257",
+   "venue": "Tottenham Hotspur Stadium",
+   "city": "London",
+   "lat": 51.6044,
+   "lng": -0.0664,
+   "feed": "Tottenham Hotspur"
+  },
+  "BIR": {
+   "name": "Birmingham City",
+   "div": 2,
+   "color": "#0000FF",
+   "venue": "St Andrew's",
+   "city": "Birmingham",
+   "lat": 52.4758,
+   "lng": -1.8681,
+   "feed": "Birmingham City"
+  },
+  "BLB": {
+   "name": "Blackburn Rovers",
+   "div": 2,
+   "color": "#009EE0",
+   "venue": "Ewood Park",
+   "city": "Blackburn",
+   "lat": 53.7286,
+   "lng": -2.4892,
+   "feed": "Blackburn Rovers"
+  },
+  "BOL": {
+   "name": "Bolton Wanderers",
+   "div": 2,
+   "color": "#263C7E",
+   "venue": "Toughsheet Community Stadium",
+   "city": "Horwich, Bolton",
+   "lat": 53.5806,
+   "lng": -2.5356,
+   "feed": "Bolton Wanderers"
+  },
+  "BRC": {
+   "name": "Bristol City",
+   "div": 2,
+   "color": "#E21A23",
+   "venue": "Ashton Gate",
+   "city": "Bristol",
+   "lat": 51.44,
+   "lng": -2.6203,
+   "feed": "Bristol City"
+  },
+  "BUR": {
+   "name": "Burnley",
+   "div": 2,
+   "color": "#6C1D45",
+   "venue": "Turf Moor",
+   "city": "Burnley",
+   "lat": 53.7892,
+   "lng": -2.2303,
+   "feed": "Burnley"
+  },
+  "CAR": {
+   "name": "Cardiff City",
+   "div": 2,
+   "color": "#0070B5",
+   "venue": "Cardiff City Stadium",
+   "city": "Cardiff",
+   "lat": 51.4728,
+   "lng": -3.2031,
+   "feed": "Cardiff City"
+  },
+  "CHA": {
+   "name": "Charlton Athletic",
+   "div": 2,
+   "color": "#D4021D",
+   "venue": "The Valley",
+   "city": "London",
+   "lat": 51.4864,
+   "lng": 0.0364,
+   "feed": "Charlton Athletic"
+  },
+  "DER": {
+   "name": "Derby County",
+   "div": 2,
+   "color": "#FFFFFF",
+   "venue": "Pride Park",
+   "city": "Derby",
+   "lat": 52.915,
+   "lng": -1.4472,
+   "feed": "Derby County"
+  },
+  "LIN": {
+   "name": "Lincoln City",
+   "div": 2,
+   "color": "#D31217",
+   "venue": "Sincil Bank",
+   "city": "Lincoln",
+   "lat": 53.2183,
+   "lng": -0.5408,
+   "feed": "Lincoln City"
+  },
+  "MID": {
+   "name": "Middlesbrough",
+   "div": 2,
+   "color": "#E11B22",
+   "venue": "Riverside Stadium",
+   "city": "Middlesbrough",
+   "lat": 54.5783,
+   "lng": -1.2169,
+   "feed": "Middlesbrough"
+  },
+  "MIL": {
+   "name": "Millwall",
+   "div": 2,
+   "color": "#001D5E",
+   "venue": "The Den",
+   "city": "London",
+   "lat": 51.4858,
+   "lng": -0.0508,
+   "feed": "Millwall"
+  },
+  "NOR": {
+   "name": "Norwich City",
+   "div": 2,
+   "color": "#FFF200",
+   "venue": "Carrow Road",
+   "city": "Norwich",
+   "lat": 52.6222,
+   "lng": 1.3092,
+   "feed": "Norwich City"
+  },
+  "POR": {
+   "name": "Portsmouth",
+   "div": 2,
+   "color": "#001489",
+   "venue": "Fratton Park",
+   "city": "Portsmouth",
+   "lat": 50.7964,
+   "lng": -1.0639,
+   "feed": "Portsmouth"
+  },
+  "PNE": {
+   "name": "Preston North End",
+   "div": 2,
+   "color": "#FFFFFF",
+   "venue": "Deepdale",
+   "city": "Preston",
+   "lat": 53.7722,
+   "lng": -2.6881,
+   "feed": "Preston North End"
+  },
+  "QPR": {
+   "name": "QPR",
+   "div": 2,
+   "color": "#1D5BA4",
+   "venue": "Loftus Road",
+   "city": "London",
+   "lat": 51.5092,
+   "lng": -0.2322,
+   "feed": "Queens Park Rangers"
+  },
+  "SHU": {
+   "name": "Sheffield United",
+   "div": 2,
+   "color": "#EE2737",
+   "venue": "Bramall Lane",
+   "city": "Sheffield",
+   "lat": 53.3703,
+   "lng": -1.4708,
+   "feed": "Sheffield United"
+  },
+  "SOU": {
+   "name": "Southampton",
+   "div": 2,
+   "color": "#D71920",
+   "venue": "St Mary's Stadium",
+   "city": "Southampton",
+   "lat": 50.9058,
+   "lng": -1.3911,
+   "feed": "Southampton"
+  },
+  "STK": {
+   "name": "Stoke City",
+   "div": 2,
+   "color": "#E03A3E",
+   "venue": "bet365 Stadium",
+   "city": "Stoke-on-Trent",
+   "lat": 52.9883,
+   "lng": -2.1756,
+   "feed": "Stoke City"
+  },
+  "SWA": {
+   "name": "Swansea City",
+   "div": 2,
+   "color": "#FFFFFF",
+   "venue": "Swansea.com Stadium",
+   "city": "Swansea",
+   "lat": 51.6422,
+   "lng": -3.9351,
+   "feed": "Swansea City"
+  },
+  "WAT": {
+   "name": "Watford",
+   "div": 2,
+   "color": "#FBEE23",
+   "venue": "Vicarage Road",
+   "city": "Watford",
+   "lat": 51.6497,
+   "lng": -0.4014,
+   "feed": "Watford"
+  },
+  "WBA": {
+   "name": "West Brom",
+   "div": 2,
+   "color": "#122F67",
+   "venue": "The Hawthorns",
+   "city": "West Bromwich",
+   "lat": 52.5092,
+   "lng": -1.9639,
+   "feed": "West Bromwich Albion"
+  },
+  "WHU": {
+   "name": "West Ham United",
+   "div": 2,
+   "color": "#7A263A",
+   "venue": "London Stadium",
+   "city": "London",
+   "lat": 51.5386,
+   "lng": -0.0164,
+   "feed": "West Ham United"
+  },
+  "WOL": {
+   "name": "Wolves",
+   "div": 2,
+   "color": "#FDB913",
+   "venue": "Molineux Stadium",
+   "city": "Wolverhampton",
+   "lat": 52.5903,
+   "lng": -2.1303,
+   "feed": "Wolverhampton Wanderers"
+  },
+  "WRE": {
+   "name": "Wrexham",
+   "div": 2,
+   "color": "#D4001A",
+   "venue": "Racecourse Ground",
+   "city": "Wrexham",
+   "lat": 53.0519,
+   "lng": -3.0036,
+   "feed": "Wrexham"
+  },
+  "BLP": {
+   "name": "Blackpool",
+   "div": 3,
+   "color": "#F68712",
+   "venue": "Bloomfield Road",
+   "city": "Blackpool",
+   "lat": 53.8047,
+   "lng": -3.0481,
+   "feed": "Blackpool",
+   "route": [
+    {
+     "round": "First round",
+     "at": "A",
+     "opponent": "Hornchurch",
+     "gf": 2,
+     "ga": 1
+    },
+    {
+     "round": "Second round",
+     "at": "A",
+     "opponent": "Salisbury",
+     "gf": 3,
+     "ga": 0
+    }
+   ]
+  },
+  "BFD": {
+   "name": "Bradford City",
+   "div": 3,
+   "color": "#7C1D3B",
+   "venue": "Valley Parade",
+   "city": "Bradford",
+   "lat": 53.8042,
+   "lng": -1.7589,
+   "feed": "Bradford City",
+   "route": [
+    {
+     "round": "First round",
+     "at": "H",
+     "opponent": "Marine",
+     "gf": 7,
+     "ga": 0
+    },
+    {
+     "round": "Second round",
+     "at": "A",
+     "opponent": "Wimborne Town",
+     "gf": 2,
+     "ga": 0
+    }
+   ]
+  },
+  "LEI": {
+   "name": "Leicester City",
+   "div": 3,
+   "color": "#003090",
+   "venue": "King Power Stadium",
+   "city": "Leicester",
+   "lat": 52.6203,
+   "lng": -1.1422,
+   "feed": "Leicester City",
+   "route": [
+    {
+     "round": "First round",
+     "at": "A",
+     "opponent": "Oxford City",
+     "gf": 4,
+     "ga": 2
+    },
+    {
+     "round": "Second round",
+     "at": "A",
+     "opponent": "Dover Athletic",
+     "gf": 5,
+     "ga": 0
+    }
+   ]
+  },
+  "LEY": {
+   "name": "Leyton Orient",
+   "div": 3,
+   "color": "#C8102E",
+   "venue": "Brisbane Road",
+   "city": "London",
+   "lat": 51.5603,
+   "lng": -0.0128,
+   "feed": "Leyton Orient",
+   "route": [
+    {
+     "round": "First round",
+     "at": "H",
+     "opponent": "Harborough Town",
+     "gf": 5,
+     "ga": 1
+    },
+    {
+     "round": "Second round",
+     "at": "A",
+     "opponent": "Port Vale",
+     "gf": 2,
+     "ga": 2,
+     "pens": "5-3"
+    }
+   ]
+  },
+  "LUT": {
+   "name": "Luton Town",
+   "div": 3,
+   "color": "#F78F1E",
+   "venue": "Kenilworth Road",
+   "city": "Luton",
+   "lat": 51.8842,
+   "lng": -0.4317,
+   "feed": "Luton Town",
+   "route": [
+    {
+     "round": "First round",
+     "at": "H",
+     "opponent": "Forest Green Rovers",
+     "gf": 2,
+     "ga": 0
+    },
+    {
+     "round": "Second round",
+     "at": "A",
+     "opponent": "AFC Fylde",
+     "gf": 4,
+     "ga": 2
+    }
+   ]
+  },
+  "MNS": {
+   "name": "Mansfield Town",
+   "div": 3,
+   "color": "#FFD400",
+   "venue": "One Call Stadium",
+   "city": "Mansfield",
+   "lat": 53.1381,
+   "lng": -1.2006,
+   "feed": "Mansfield Town",
+   "route": [
+    {
+     "round": "First round",
+     "at": "H",
+     "opponent": "Macclesfield",
+     "gf": 3,
+     "ga": 0
+    },
+    {
+     "round": "Second round",
+     "at": "A",
+     "opponent": "Colchester United",
+     "gf": 1,
+     "ga": 0
+    }
+   ]
+  },
+  "MKD": {
+   "name": "MK Dons",
+   "div": 3,
+   "color": "#FFFFFF",
+   "venue": "Stadium MK",
+   "city": "Milton Keynes",
+   "lat": 52.0094,
+   "lng": -0.7333,
+   "feed": "Milton Keynes Dons",
+   "route": [
+    {
+     "round": "First round",
+     "at": "H",
+     "opponent": "Swindon Town",
+     "gf": 2,
+     "ga": 1
+    },
+    {
+     "round": "Second round",
+     "at": "A",
+     "opponent": "Wycombe Wanderers",
+     "gf": 2,
+     "ga": 0
+    }
+   ]
+  },
+  "NTC": {
+   "name": "Notts County",
+   "div": 3,
+   "color": "#111111",
+   "venue": "Meadow Lane",
+   "city": "Nottingham",
+   "lat": 52.9425,
+   "lng": -1.1372,
+   "feed": "Notts County",
+   "route": [
+    {
+     "round": "First round",
+     "at": "A",
+     "opponent": "Altrincham",
+     "gf": 2,
+     "ga": 2,
+     "pens": "3-2"
+    },
+    {
+     "round": "Second round",
+     "at": "A",
+     "opponent": "Guiseley",
+     "gf": 4,
+     "ga": 2
+    }
+   ]
+  },
+  "REA": {
+   "name": "Reading",
+   "div": 3,
+   "color": "#004494",
+   "venue": "Select Car Leasing Stadium",
+   "city": "Reading",
+   "lat": 51.4222,
+   "lng": -0.9828,
+   "feed": "Reading",
+   "route": [
+    {
+     "round": "First round",
+     "at": "A",
+     "opponent": "Peterborough United",
+     "gf": 5,
+     "ga": 0
+    },
+    {
+     "round": "Second round",
+     "at": "H",
+     "opponent": "Stockport County",
+     "gf": 2,
+     "ga": 1
+    }
+   ]
+  },
+  "WIG": {
+   "name": "Wigan Athletic",
+   "div": 3,
+   "color": "#1D59AF",
+   "venue": "Brick Community Stadium",
+   "city": "Wigan",
+   "lat": 53.5478,
+   "lng": -2.6539,
+   "feed": "Wigan Athletic",
+   "route": [
+    {
+     "round": "First round",
+     "at": "A",
+     "opponent": "Boreham Wood",
+     "gf": 3,
+     "ga": 0
+    },
+    {
+     "round": "Second round",
+     "at": "H",
+     "opponent": "Barnsley",
+     "gf": 2,
+     "ga": 1
+    }
+   ]
+  },
+  "BAR": {
+   "name": "Barnet",
+   "div": 4,
+   "color": "#F9A01B",
+   "venue": "The Hive",
+   "city": "London",
+   "lat": 51.6026,
+   "lng": -0.2918,
+   "feed": "Barnet",
+   "route": [
+    {
+     "round": "First round",
+     "at": "H",
+     "opponent": "Tranmere Rovers",
+     "gf": 3,
+     "ga": 0
+    },
+    {
+     "round": "Second round",
+     "at": "A",
+     "opponent": "Plymouth Parkway",
+     "gf": 1,
+     "ga": 0
+    }
+   ]
+  },
+  "CHF": {
+   "name": "Chesterfield",
+   "div": 4,
+   "color": "#1E3F8F",
+   "venue": "SMH Group Stadium",
+   "city": "Chesterfield",
+   "lat": 53.2536,
+   "lng": -1.4258,
+   "feed": "Chesterfield",
+   "route": [
+    {
+     "round": "First round",
+     "at": "H",
+     "opponent": "Yeovil Town",
+     "gf": 4,
+     "ga": 3
+    },
+    {
+     "round": "Second round",
+     "at": "H",
+     "opponent": "Cheltenham Town",
+     "gf": 3,
+     "ga": 1
+    }
+   ]
+  },
+  "CRE": {
+   "name": "Crewe Alexandra",
+   "div": 4,
+   "color": "#D4021D",
+   "venue": "Gresty Road",
+   "city": "Crewe",
+   "lat": 53.0875,
+   "lng": -2.4358,
+   "feed": "Crewe Alexandra",
+   "route": [
+    {
+     "round": "First round",
+     "at": "H",
+     "opponent": "AFC Wimbledon",
+     "gf": 2,
+     "ga": 1
+    },
+    {
+     "round": "Second round",
+     "at": "H",
+     "opponent": "Plymouth Argyle",
+     "gf": 3,
+     "ga": 2
+    }
+   ]
+  },
+  "EXE": {
+   "name": "Exeter City",
+   "div": 4,
+   "color": "#E2001A",
+   "venue": "St James Park",
+   "city": "Exeter",
+   "lat": 50.7308,
+   "lng": -3.5211,
+   "feed": "Exeter City",
+   "route": [
+    {
+     "round": "First round",
+     "at": "A",
+     "opponent": "Huddersfield Town",
+     "gf": 2,
+     "ga": 1
+    },
+    {
+     "round": "Second round",
+     "at": "H",
+     "opponent": "Stevenage",
+     "gf": 3,
+     "ga": 1
+    }
+   ]
+  },
+  "GRI": {
+   "name": "Grimsby Town",
+   "div": 4,
+   "color": "#111111",
+   "venue": "Blundell Park",
+   "city": "Cleethorpes",
+   "lat": 53.5703,
+   "lng": -0.0464,
+   "feed": "Grimsby Town",
+   "route": [
+    {
+     "round": "First round",
+     "at": "A",
+     "opponent": "Stafford Rangers",
+     "gf": 3,
+     "ga": 3,
+     "pens": "3-2"
+    },
+    {
+     "round": "Second round",
+     "at": "H",
+     "opponent": "Oldham Athletic",
+     "gf": 3,
+     "ga": 2
+    }
+   ]
+  },
+  "NPC": {
+   "name": "Newport County",
+   "div": 4,
+   "color": "#F5A300",
+   "venue": "Rodney Parade",
+   "city": "Newport",
+   "lat": 51.5883,
+   "lng": -2.9878,
+   "feed": "Newport County",
+   "route": [
+    {
+     "round": "First round",
+     "at": "H",
+     "opponent": "Walsall",
+     "gf": 3,
+     "ga": 1
+    },
+    {
+     "round": "Second round",
+     "at": "A",
+     "opponent": "Rochdale",
+     "gf": 3,
+     "ga": 2
+    }
+   ]
+  },
+  "ROT": {
+   "name": "Rotherham United",
+   "div": 4,
+   "color": "#D7182A",
+   "venue": "New York Stadium",
+   "city": "Rotherham",
+   "lat": 53.4279,
+   "lng": -1.362,
+   "feed": "Rotherham United",
+   "route": [
+    {
+     "round": "First round",
+     "at": "A",
+     "opponent": "Bromley",
+     "gf": 2,
+     "ga": 0
+    },
+    {
+     "round": "Second round",
+     "at": "H",
+     "opponent": "Bristol Rovers",
+     "gf": 3,
+     "ga": 0
+    }
+   ]
+  },
+  "SHR": {
+   "name": "Shrewsbury Town",
+   "div": 4,
+   "color": "#0066B3",
+   "venue": "Croud Meadow",
+   "city": "Shrewsbury",
+   "lat": 52.6886,
+   "lng": -2.7493,
+   "feed": "Shrewsbury Town",
+   "route": [
+    {
+     "round": "First round",
+     "at": "A",
+     "opponent": "Eastleigh",
+     "gf": 2,
+     "ga": 1
+    },
+    {
+     "round": "Second round",
+     "at": "H",
+     "opponent": "Burton Albion",
+     "gf": 3,
+     "ga": 2
+    }
+   ]
+  },
+  "YOR": {
+   "name": "York City",
+   "div": 4,
+   "color": "#C8102E",
+   "venue": "LNER Community Stadium",
+   "city": "York",
+   "lat": 53.9847,
+   "lng": -1.0528,
+   "feed": "York City",
+   "route": [
+    {
+     "round": "First round",
+     "at": "H",
+     "opponent": "Northampton Town",
+     "gf": 4,
+     "ga": 0
+    },
+    {
+     "round": "Second round",
+     "at": "H",
+     "opponent": "Carlisle United",
+     "gf": 6,
+     "ga": 2
+    }
+   ]
+  },
+  "BRW": {
+   "name": "Barrow",
+   "div": 5,
+   "color": "#0A4FA3",
+   "venue": "Holker Street",
+   "city": "Barrow-in-Furness",
+   "lat": 54.1233,
+   "lng": -3.235,
+   "feed": "Barrow",
+   "route": [
+    {
+     "round": "4th qualifying round",
+     "at": "H",
+     "opponent": "Gloucester City",
+     "gf": 0,
+     "ga": 0
+    },
+    {
+     "round": "Qualifying replay",
+     "at": "A",
+     "opponent": "Gloucester City",
+     "gf": 2,
+     "ga": 0
+    },
+    {
+     "round": "First round",
+     "at": "A",
+     "opponent": "Gillingham",
+     "gf": 1,
+     "ga": 0
+    },
+    {
+     "round": "Second round",
+     "at": "H",
+     "opponent": "Kidderminster Harriers",
+     "gf": 3,
+     "ga": 3,
+     "pens": "5-3"
+    }
+   ]
+  }
+ },
+ "matches": [
+  {
+   "id": "lei-wig",
+   "home": "LEI",
+   "away": "WIG",
+   "kickoff": "2027-01-08T19:30:00+00:00",
+   "tv": [
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "Two recent winners, now in the third tier",
+   "tie": "Between them they won the FA Cup in 2013 and 2021. This season they meet as League One neighbours.",
+   "stories": [
+    {
+     "team": "LEI",
+     "title": "Fifth final lucky",
+     "text": "Leicester lost their first four FA Cup finals. In 2021 Youri Tielemans hit one from 25 yards against Chelsea and the wait was over."
+    },
+    {
+     "team": "WIG",
+     "title": "Won the Cup, went down",
+     "text": "Ben Watson headed a stoppage-time winner against Manchester City in the 2013 final. Three days later Wigan were relegated, the first club to win the Cup and go down in the same season."
+    }
+   ],
+   "drive": {
+    "km": 183,
+    "min": 138
+   }
+  },
+  {
+   "id": "sou-mil",
+   "home": "SOU",
+   "away": "MIL",
+   "kickoff": "2027-01-08T19:30:00+00:00",
+   "tv": [
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "The Second Division winners v the second-tier finalists",
+   "tie": "Both clubs have reached a final from outside the top flight. One of them won it.",
+   "stories": [
+    {
+     "team": "SOU",
+     "title": "Bobby Stokes, 1976",
+     "text": "Southampton were in the Second Division when Stokes scored seven minutes from time to beat Manchester United 1-0. It is still the club's only major trophy."
+    },
+    {
+     "team": "MIL",
+     "title": "A 17-year-old in the final",
+     "text": "Millwall reached the 2004 final under player-manager Dennis Wise. Curtis Weston came on aged 17 years and 119 days, the youngest player ever to appear in an FA Cup final."
+    }
+   ],
+   "drive": {
+    "km": 136,
+    "min": 127
+   }
+  },
+  {
+   "id": "wol-eve",
+   "home": "WOL",
+   "away": "EVE",
+   "kickoff": "2027-01-08T19:30:00+00:00",
+   "tv": [
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "A repeat of the 1893 final",
+   "tie": "Wolves won the first of their four FA Cups against Everton. Harry Allen scored the only goal at Fallowfield in Manchester, where the crowd was so big it spilled up to the touchline.",
+   "stories": [
+    {
+     "team": "WOL",
+     "title": "Four-time winners",
+     "text": "Wolves lifted the Cup in 1893, 1908, 1949 and 1960. The 1908 side did it from the Second Division."
+    },
+    {
+     "team": "EVE",
+     "title": "The first shirt numbers",
+     "text": "Players wore numbers in an FA Cup final for the first time in 1933. Everton had 1 to 11, Manchester City had 12 to 22, and Everton won 3-0."
+    }
+   ],
+   "drive": {
+    "km": 144,
+    "min": 114
+   }
+  },
+  {
+   "id": "bfd-ars",
+   "home": "BFD",
+   "away": "ARS",
+   "kickoff": "2027-01-08T19:45:00+00:00",
+   "tv": [
+    "TNT Sports 1",
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "The trophy comes from Bradford",
+   "tie": "In December 2012 Bradford were in the fourth tier when they knocked Arsenal out of the League Cup on penalties at this ground. They went all the way to the final.",
+   "stories": [
+    {
+     "team": "BFD",
+     "title": "Made here, won here first",
+     "text": "The design of today's FA Cup dates from 1911, when Fattorini's of Bradford made a new trophy. The first club to win it was Bradford City, with a goal from captain Jimmy Speirs. He was killed in the First World War in 1917."
+    },
+    {
+     "team": "ARS",
+     "title": "The record holders",
+     "text": "Arsenal have won the FA Cup 14 times, more than anyone else. This season they have already lost a cup tie to a League Two side, Fleetwood Town."
+    }
+   ],
+   "drive": {
+    "km": 324,
+    "min": 236
+   }
+  },
+  {
+   "id": "sun-mid",
+   "home": "SUN",
+   "away": "MID",
+   "kickoff": "2027-01-09T12:15:00+00:00",
+   "tv": [
+    "TNT Sports 1",
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "A row that has lasted since 1887",
+   "tie": "They first met in the FA Cup in 1887. Sunderland won the replay, Middlesbrough protested that three Scottish players had been brought in against the rules, and Sunderland were thrown out.",
+   "stories": [
+    {
+     "team": "SUN",
+     "title": "The double save",
+     "text": "In 1973 Second Division Sunderland beat Leeds, the holders, 1-0 at Wembley. Ian Porterfield got the goal, but fans still talk about Jim Montgomery's double save."
+    },
+    {
+     "team": "MID",
+     "title": "Two finals and relegation",
+     "text": "In 1996-97 Middlesbrough lost both domestic cup finals and went down. Chelsea scored after 43 seconds in the FA Cup final."
+    }
+   ],
+   "drive": {
+    "km": 50,
+    "min": 44
+   }
+  },
+  {
+   "id": "shr-bir",
+   "home": "SHR",
+   "away": "BIR",
+   "kickoff": "2027-01-09T12:15:00+00:00",
+   "tv": [
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "Two divisions apart, one hour up the road",
+   "tie": "Shrewsbury have done this before. Everton arrived in January 2003 with a 17-year-old Wayne Rooney and lost 2-1.",
+   "stories": [
+    {
+     "team": "SHR",
+     "title": "The man in the coracle",
+     "text": "At the old Gay Meadow ground the ball often ended up in the River Severn. Coracle maker Fred Davies sat in his little boat on match days and paddled out to fetch it."
+    },
+    {
+     "team": "BIR",
+     "title": "A final without a home tie",
+     "text": "Birmingham were drawn away in every round on the way to the 1956 final. They lost it to Manchester City, whose goalkeeper Bert Trautmann played the last 17 minutes with a broken neck."
+    }
+   ],
+   "drive": {
+    "km": 76,
+    "min": 57
+   }
+  },
+  {
+   "id": "npc-swa",
+   "home": "NPC",
+   "away": "SWA",
+   "kickoff": "2027-01-09T12:15:00+00:00",
+   "tv": [
+    "BBC One Wales",
+    "TNT Sports 2",
+    "HBO Max"
+   ],
+   "free": 1,
+   "headline": "A South Wales derby in the English Cup",
+   "tie": "A little over 50 miles of road and two divisions separate them.",
+   "stories": [
+    {
+     "team": "NPC",
+     "title": "The Exiles",
+     "text": "Newport County went out of business in 1989. Supporters started again, and the new club spent its first season playing across the border in Moreton-in-Marsh. In 2019 they knocked out Leicester."
+    },
+    {
+     "team": "SWA",
+     "title": "Anfield, 1964",
+     "text": "Second Division Swansea won 2-1 at Liverpool in the 1964 quarter-final. Liverpool were champions a few weeks later. Swansea lost their semi-final to Preston."
+    }
+   ],
+   "drive": {
+    "km": 86,
+    "min": 72
+   }
+  },
+  {
+   "id": "bol-bur",
+   "home": "BOL",
+   "away": "BUR",
+   "kickoff": "2027-01-09T12:15:00+00:00",
+   "tv": [
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "The White Horse and the King",
+   "tie": "Two founder members of the Football League from 1888, about 30 miles apart by road.",
+   "stories": [
+    {
+     "team": "BOL",
+     "title": "The first Wembley final",
+     "text": "Bolton beat West Ham 2-0 in 1923, once police had cleared the pitch. The official crowd was 126,047 and thousands more climbed in. A white horse called Billie became the star of the day."
+    },
+    {
+     "team": "BUR",
+     "title": "In front of the King",
+     "text": "Burnley won the Cup in 1914 with George V watching, the first time a reigning monarch attended the final. Bert Freeman's goal beat Liverpool."
+    }
+   ],
+   "drive": {
+    "km": 50,
+    "min": 40
+   }
+  },
+  {
+   "id": "ips-bou",
+   "home": "IPS",
+   "away": "BOU",
+   "kickoff": "2027-01-09T15:00:00+00:00",
+   "tv": [],
+   "free": 0,
+   "headline": "The scorer who could not carry on",
+   "tie": "An all-Premier League tie between two clubs with a taste for beating big names.",
+   "stories": [
+    {
+     "team": "IPS",
+     "title": "Roger Osborne, 1978",
+     "text": "Osborne scored the goal that beat Arsenal in the 1978 final, was mobbed by his team-mates and had to be substituted straight away, worn out by the heat and the moment."
+    },
+    {
+     "team": "BOU",
+     "title": "Nine goals in one tie",
+     "text": "Ted MacDougall scored nine for Bournemouth against Margate in 1971, still a record for the competition proper. In 1984 Harry Redknapp's Third Division side knocked out the holders, Manchester United."
+    }
+   ],
+   "drive": {
+    "km": 314,
+    "min": 218
+   }
+  },
+  {
+   "id": "shu-lin",
+   "home": "SHU",
+   "away": "LIN",
+   "kickoff": "2027-01-09T15:00:00+00:00",
+   "tv": [],
+   "free": 0,
+   "headline": "Giant-killers at one of the oldest grounds",
+   "tie": "Lincoln were a non-League club less than ten years ago. Now they play Sheffield United in the league too.",
+   "stories": [
+    {
+     "team": "SHU",
+     "title": "Fatty Foulke loses his temper",
+     "text": "Goalkeeper William Foulke was so angry with the referee after the drawn 1902 final that, the story goes, he chased him down the corridor with no clothes on. United won the replay."
+    },
+    {
+     "team": "LIN",
+     "title": "Non-League in the quarter-finals",
+     "text": "In 2017 Lincoln became the first non-League side to reach the quarter-finals since 1914. Sean Raggett's late header at Premier League Burnley took them there."
+    }
+   ],
+   "drive": {
+    "km": 80,
+    "min": 74
+   }
+  },
+  {
+   "id": "lut-por",
+   "home": "LUT",
+   "away": "POR",
+   "kickoff": "2027-01-09T15:00:00+00:00",
+   "tv": [],
+   "free": 0,
+   "headline": "They kept the Cup for seven years",
+   "tie": "Portsmouth won in 1939 and held the trophy until 1946, because the war stopped the competition.",
+   "stories": [
+    {
+     "team": "LUT",
+     "title": "Non-League Luton stun Norwich",
+     "text": "In January 2013 Luton were a fifth-tier side when Scott Rendell scored late to win at Premier League Norwich. No non-League club had beaten a top-flight team since 1989. Ten years later Luton were in the Premier League."
+    },
+    {
+     "team": "POR",
+     "title": "The lucky spats",
+     "text": "Manager Jack Tinn wore the same white spats for every tie of the 1939 run, and it is said that one player had to fasten them for him. Portsmouth beat the favourites, Wolves, 4-1."
+    }
+   ],
+   "drive": {
+    "km": 157,
+    "min": 114
+   }
+  },
+  {
+   "id": "ley-chf",
+   "home": "LEY",
+   "away": "CHF",
+   "kickoff": "2027-01-09T15:00:00+00:00",
+   "tv": [],
+   "free": 0,
+   "headline": "Two semi-finalists nobody expected",
+   "tie": "Orient got there in 1978 from the Second Division, Chesterfield in 1997 from the third tier.",
+   "stories": [
+    {
+     "team": "LEY",
+     "title": "The first to enlist",
+     "text": "In the First World War the club, then called Clapton Orient, was the first in the League to join up together. Around 40 players and staff served, and three players were killed at the Somme."
+    },
+    {
+     "team": "CHF",
+     "title": "The goal that was not given",
+     "text": "Chesterfield led Middlesbrough 2-1 in the 1997 semi-final when Jonathan Howard's shot hit the bar and came down over the line. It was not given. The game ended 3-3 and they lost the replay."
+    }
+   ],
+   "drive": {
+    "km": 252,
+    "min": 184
+   }
+  },
+  {
+   "id": "bar-yor",
+   "home": "BAR",
+   "away": "YOR",
+   "kickoff": "2027-01-09T15:00:00+00:00",
+   "tv": [],
+   "free": 0,
+   "headline": "League Two meets League Two",
+   "tie": "The only tie of the round between two fourth-tier clubs, so one of them is certain to reach round four.",
+   "stories": [
+    {
+     "team": "BAR",
+     "title": "Football on television",
+     "text": "In October 1946 the BBC showed Barnet v Wealdstone live, its first football broadcast after the war. Viewers saw 20 minutes of the first half and part of the second, until it got too dark."
+    },
+    {
+     "team": "YOR",
+     "title": "Nearly at Wembley",
+     "text": "Third Division York beat Stanley Matthews' Blackpool and Tottenham in 1955, then took Newcastle to a semi-final replay. Thirty years later Keith Houchen's penalty knocked out Arsenal."
+    }
+   ],
+   "drive": {
+    "km": 331,
+    "min": 228
+   }
+  },
+  {
+   "id": "blp-qpr",
+   "home": "BLP",
+   "away": "QPR",
+   "kickoff": "2027-01-09T15:00:00+00:00",
+   "tv": [],
+   "free": 0,
+   "headline": "The Matthews Final club",
+   "tie": "Blackpool have won the FA Cup once, and that one afternoon is still talked about.",
+   "stories": [
+    {
+     "team": "BLP",
+     "title": "3-1 down with 22 minutes left",
+     "text": "Blackpool beat Bolton 4-3 in the 1953 final. It is remembered for 38-year-old Stanley Matthews on the wing, although Stan Mortensen scored the first FA Cup final hat-trick at Wembley."
+    },
+    {
+     "team": "QPR",
+     "title": "One penalty from the Cup",
+     "text": "Second Division QPR took Tottenham to a replay in the 1982 final and lost it 1-0 to an early Glenn Hoddle penalty."
+    }
+   ],
+   "drive": {
+    "km": 385,
+    "min": 267
+   }
+  },
+  {
+   "id": "ful-bha",
+   "home": "FUL",
+   "away": "BHA",
+   "kickoff": "2027-01-09T15:00:00+00:00",
+   "tv": [],
+   "free": 0,
+   "headline": "And Smith must score",
+   "tie": "Each club has played in one FA Cup final. Both lost, and both finals are remembered anyway.",
+   "stories": [
+    {
+     "team": "FUL",
+     "title": "Bobby Moore's last Wembley final",
+     "text": "Second Division Fulham needed 11 matches to reach the 1975 final. Moore, aged 34, was playing against West Ham, the club he had captained to the Cup in 1964. West Ham won 2-0."
+    },
+    {
+     "team": "BHA",
+     "title": "A helicopter to Wembley",
+     "text": "Brighton flew to the 1983 final by helicopter. In the last minute of extra time Gordon Smith was clean through at 2-2, but Gary Bailey saved. Manchester United won the replay 4-0."
+    }
+   ],
+   "drive": {
+    "km": 96,
+    "min": 83
+   }
+  },
+  {
+   "id": "mkd-car",
+   "home": "MKD",
+   "away": "CAR",
+   "kickoff": "2027-01-09T15:00:00+00:00",
+   "tv": [],
+   "free": 0,
+   "headline": "The year the Cup left England",
+   "tie": "Cardiff are still the only club from outside England to have won the FA Cup.",
+   "stories": [
+    {
+     "team": "MKD",
+     "title": "A replica handed back",
+     "text": "MK Dons grew out of Wimbledon, the 1988 winners, who moved to Milton Keynes in 2003. In 2007 the club gave up its claim to that history and the replica Cup went back to the London Borough of Merton."
+    },
+    {
+     "team": "CAR",
+     "title": "Cardiff, 1927",
+     "text": "Hughie Ferguson's shot slipped through the hands of Arsenal goalkeeper Dan Lewis, who was Welsh. At the same final the crowd sang Abide with Me for the first time, a tradition ever since."
+    }
+   ],
+   "drive": {
+    "km": 232,
+    "min": 184
+   }
+  },
+  {
+   "id": "cha-rot",
+   "home": "CHA",
+   "away": "ROT",
+   "kickoff": "2027-01-09T15:00:00+00:00",
+   "tv": [],
+   "free": 0,
+   "headline": "A final with a burst ball, twice",
+   "tie": "Two divisions separate them now. Both have a place in cup final history.",
+   "stories": [
+    {
+     "team": "CHA",
+     "title": "One minute, two goals, both ends",
+     "text": "In the 1946 final Bert Turner scored an own goal for Derby and then equalised for Charlton within a minute. The ball burst that day, and another burst in the 1947 final, which Charlton won."
+    },
+    {
+     "team": "ROT",
+     "title": "The first League Cup finalists",
+     "text": "Rotherham played in the first League Cup final, in 1961. They beat Aston Villa 2-0 at home but lost the second leg 3-0 after extra time."
+    }
+   ],
+   "drive": {
+    "km": 289,
+    "min": 212
+   }
+  },
+  {
+   "id": "cre-ntc",
+   "home": "CRE",
+   "away": "NTC",
+   "kickoff": "2027-01-09T15:00:00+00:00",
+   "tv": [],
+   "free": 0,
+   "headline": "The oldest club in the League hits the road",
+   "tie": "Notts County were founded in 1862, before the FA itself and before the Cup.",
+   "stories": [
+    {
+     "team": "CRE",
+     "title": "A semi-final in 1888",
+     "text": "Crewe were one game from the final in 1888 but lost to Preston. Later they became famous for young players: David Platt, Danny Murphy, Robbie Savage and Dean Ashton all came through here."
+    },
+    {
+     "team": "NTC",
+     "title": "Black and white stripes",
+     "text": "In 1894 Notts County were the first Second Division club to win the Cup, with a Jimmy Logan hat-trick in the final. Nine years later their shirts were sent to Turin, and Juventus have worn the stripes ever since."
+    }
+   ],
+   "drive": {
+    "km": 109,
+    "min": 87
+   }
+  },
+  {
+   "id": "nfo-liv",
+   "home": "NFO",
+   "away": "LIV",
+   "kickoff": "2027-01-09T17:15:00+00:00",
+   "tv": [
+    "BBC One",
+    "TNT Sports 2",
+    "BBC iPlayer",
+    "HBO Max"
+   ],
+   "free": 1,
+   "headline": "Ten wins between them",
+   "tie": "Forest have won the Cup twice and Liverpool eight times.",
+   "stories": [
+    {
+     "team": "NFO",
+     "title": "Elton John's cousin",
+     "text": "Roy Dwight scored for Forest after ten minutes of the 1959 final and was carried off with a broken leg after half an hour. There were no substitutes, so ten men held on to beat Luton 2-1."
+    },
+    {
+     "team": "LIV",
+     "title": "A broken collarbone",
+     "text": "Gerry Byrne broke his collarbone in the opening minutes of the 1965 final and told nobody on the Leeds side. He played for almost two hours, set up the first goal, and Liverpool won their first Cup."
+    }
+   ],
+   "drive": {
+    "km": 174,
+    "min": 133
+   }
+  },
+  {
+   "id": "wre-wat",
+   "home": "WRE",
+   "away": "WAT",
+   "kickoff": "2027-01-09T17:15:00+00:00",
+   "tv": [
+    "S4C",
+    "HBO Max"
+   ],
+   "free": 1,
+   "headline": "Hollywood hosts Elton John's old club",
+   "tie": "Wrexham belong to actors Ryan Reynolds and Rob Mac. Elton John was Watford chairman when they reached the final.",
+   "stories": [
+    {
+     "team": "WRE",
+     "title": "92nd beats champions",
+     "text": "In January 1992 Arsenal were the champions of England. Wrexham had just finished bottom of the whole Football League. Mickey Thomas, 37, hit a free kick into the top corner and Wrexham won 2-1."
+    },
+    {
+     "team": "WAT",
+     "title": "Tears before kick-off",
+     "text": "The cameras caught Elton John crying during Abide with Me before the 1984 final. Watford lost 2-0 to Everton."
+    }
+   ],
+   "drive": {
+    "km": 286,
+    "min": 200
+   }
+  },
+  {
+   "id": "avl-brc",
+   "home": "AVL",
+   "away": "BRC",
+   "kickoff": "2027-01-09T17:45:00+00:00",
+   "tv": [
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "The stolen Cup",
+   "tie": "Villa have won the Cup seven times. Bristol City have been to one final, in 1909, and lost it to Manchester United.",
+   "stories": [
+    {
+     "team": "AVL",
+     "title": "Who took the trophy?",
+     "text": "Villa won the Cup in 1895 and put it in the window of William Shillcock's shop in Birmingham. On a September night it was stolen, and it was never found."
+    },
+    {
+     "team": "BRC",
+     "title": "The night Souness left",
+     "text": "Second-tier Bristol City won a replay 1-0 at Anfield in 1994 with a goal from Brian Tinnion. Liverpool manager Graeme Souness was gone within days."
+    }
+   ],
+   "drive": {
+    "km": 151,
+    "min": 116
+   }
+  },
+  {
+   "id": "lee-cry",
+   "home": "LEE",
+   "away": "CRY",
+   "kickoff": "2027-01-09T17:45:00+00:00",
+   "tv": [
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "From winners to victims in eight months",
+   "tie": "Palace won their first major trophy in this competition in 2025, and lost it in the biggest upset the Cup has seen.",
+   "stories": [
+    {
+     "team": "LEE",
+     "title": "The centenary final",
+     "text": "Leeds have won the FA Cup once. Allan Clarke's diving header beat Arsenal in 1972, a hundred years after the first final."
+    },
+    {
+     "team": "CRY",
+     "title": "Beaten by the sixth tier",
+     "text": "In January 2026 Macclesfield knocked out Palace, the holders, 2-1. The last holders beaten by a non-League club were Wolves in 1909. The non-League club that beat them was Crystal Palace."
+    }
+   ],
+   "drive": {
+    "km": 332,
+    "min": 254
+   }
+  },
+  {
+   "id": "exe-mci",
+   "home": "EXE",
+   "away": "MCI",
+   "kickoff": "2027-01-09T20:00:00+00:00",
+   "tv": [
+    "TNT Sports 1",
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "It finished 10-1 last time",
+   "tie": "These two met in the third round a year ago at the Etihad and City scored ten. This time Exeter are at home.",
+   "stories": [
+    {
+     "team": "EXE",
+     "title": "Brazil's first opponents",
+     "text": "In 1914 Exeter toured South America and played the first match in the history of the Brazil national team. Since 2003 the club has been owned by its supporters. In 2005, as a non-League side, they drew 0-0 at Old Trafford."
+    },
+    {
+     "team": "MCI",
+     "title": "The holders",
+     "text": "City beat Chelsea 1-0 in the 2026 final with a goal from Antoine Semenyo. It was their fourth final in a row, which no club had done before."
+    }
+   ],
+   "drive": {
+    "km": 388,
+    "min": 277
+   }
+  },
+  {
+   "id": "cov-brw",
+   "home": "COV",
+   "away": "BRW",
+   "kickoff": "2027-01-10T12:00:00+00:00",
+   "tv": [
+    "TNT Sports 1",
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "The last non-League team standing",
+   "tie": "Barrow are the only club left from outside the Football League. The gap to Coventry is four divisions, the biggest of the round.",
+   "stories": [
+    {
+     "team": "COV",
+     "title": "Winners in 1987, beaten in 1989",
+     "text": "Keith Houchen's diving header helped Coventry beat Tottenham 3-2 in the 1987 final. Less than two years later, still a top-flight club, they lost to non-League Sutton United."
+    },
+    {
+     "team": "BRW",
+     "title": "48 years to come back",
+     "text": "Barrow were voted out of the Football League in 1972 and needed until 2020 to return. They dropped out again in 2026. They got here by beating Kidderminster on penalties after a 3-3 draw."
+    }
+   ],
+   "drive": {
+    "km": 307,
+    "min": 215
+   }
+  },
+  {
+   "id": "mns-tot",
+   "home": "MNS",
+   "away": "TOT",
+   "kickoff": "2027-01-10T13:30:00+00:00",
+   "tv": [
+    "BBC One",
+    "TNT Sports 2",
+    "BBC iPlayer",
+    "HBO Max"
+   ],
+   "free": 1,
+   "headline": "Nigel Clough and the one that got away",
+   "tie": "The FA Cup was the big trophy Brian Clough never won as a manager. His last chance was the 1991 final, lost to Tottenham. His son Nigel played in that Forest side. Today he manages Mansfield.",
+   "stories": [
+    {
+     "team": "MNS",
+     "title": "Three World Cup winners go home",
+     "text": "This season they knocked out Macclesfield, who had beaten the holders a year earlier. In 1969 Third Division Mansfield beat West Ham 3-0 in the fifth round. West Ham had Bobby Moore, Geoff Hurst and Martin Peters in the team."
+    },
+    {
+     "team": "TOT",
+     "title": "Winners from outside the League",
+     "text": "Tottenham were a Southern League club when they won the Cup in 1901. No other non-League side has done it since the Football League began in 1888."
+    }
+   ],
+   "drive": {
+    "km": 223,
+    "min": 165
+   }
+  },
+  {
+   "id": "bre-hul",
+   "home": "BRE",
+   "away": "HUL",
+   "kickoff": "2027-01-10T14:30:00+00:00",
+   "tv": [
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "Two goals up after eight minutes",
+   "tie": "Hull have played in one FA Cup final, and for a few minutes it looked won.",
+   "stories": [
+    {
+     "team": "BRE",
+     "title": "A pub on every corner",
+     "text": "Brentford's old Griffin Park had a pub at each of its four corners. From there, as a Third Division club, they reached the quarter-finals in 1989."
+    },
+    {
+     "team": "HUL",
+     "title": "So close in 2014",
+     "text": "Hull were 2-0 up on Arsenal after eight minutes of the 2014 final. Arsenal levelled and Aaron Ramsey won it 3-2 in extra time."
+    }
+   ],
+   "drive": {
+    "km": 301,
+    "min": 236
+   }
+  },
+  {
+   "id": "gri-rea",
+   "home": "GRI",
+   "away": "REA",
+   "kickoff": "2027-01-10T14:30:00+00:00",
+   "tv": [
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "Bring an inflatable haddock",
+   "tie": "Grimsby fans take a plastic fish called Harry Haddock to big cup ties.",
+   "stories": [
+    {
+     "team": "GRI",
+     "title": "Always playing away",
+     "text": "Grimsby Town's ground is in Cleethorpes, the next town along. In 2023 they became the first team to beat five clubs from higher divisions in one FA Cup run. Their 1939 semi-final still holds the crowd record at Old Trafford: 76,962."
+    },
+    {
+     "team": "REA",
+     "title": "18-0",
+     "text": "Reading's heaviest defeat came in this competition, 18-0 at Preston in 1894. Their best runs ended in the semi-finals of 1927 and 2015."
+    }
+   ],
+   "drive": {
+    "km": 336,
+    "min": 243
+   }
+  },
+  {
+   "id": "nor-der",
+   "home": "NOR",
+   "away": "DER",
+   "kickoff": "2027-01-10T14:30:00+00:00",
+   "tv": [
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "The oldest song v the gypsy curse",
+   "tie": "Two Championship clubs, and two of the best stories in the competition.",
+   "stories": [
+    {
+     "team": "NOR",
+     "title": "The 59 Cup run",
+     "text": "Third Division Norwich beat Manchester United 3-0 and knocked out Tottenham on the way to the 1959 semi-final. Their song, On the Ball, City, is believed to be the oldest football song still in use."
+    },
+    {
+     "team": "DER",
+     "title": "Lifting the curse",
+     "text": "Legend says that gypsies moved off the Baseball Ground site cursed Derby never to win the Cup. Before the 1946 final the captain went to ask them to lift it. Derby won 4-1."
+    }
+   ],
+   "drive": {
+    "km": 226,
+    "min": 188
+   }
+  },
+  {
+   "id": "pne-whu",
+   "home": "PNE",
+   "away": "WHU",
+   "kickoff": "2027-01-10T14:30:00+00:00",
+   "tv": [
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "A repeat of the 1964 final",
+   "tie": "West Ham won it 3-2 in the last minute. Preston had Howard Kendall, aged 17 years and 345 days, the youngest player in a Wembley final at that time.",
+   "stories": [
+    {
+     "team": "PNE",
+     "title": "26-0",
+     "text": "Preston beat Hyde 26-0 in 1887, the biggest win in English football. Two seasons later they won the first Double, unbeaten in the League and without conceding a goal in the Cup."
+    },
+    {
+     "team": "WHU",
+     "title": "The last outsiders",
+     "text": "West Ham were in the Second Division when Trevor Brooking headed the winner against Arsenal in 1980. No club from outside the top flight has won the Cup since, and West Ham are in the second tier again."
+    }
+   ],
+   "drive": {
+    "km": 382,
+    "min": 268
+   }
+  },
+  {
+   "id": "wba-stk",
+   "home": "WBA",
+   "away": "STK",
+   "kickoff": "2027-01-10T14:30:00+00:00",
+   "tv": [
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "A Championship heavyweight tie",
+   "tie": "Both have spent this season near the top of the Championship.",
+   "stories": [
+    {
+     "team": "WBA",
+     "title": "Cup and promotion together",
+     "text": "In 1931 West Brom won the FA Cup and promotion from the Second Division in the same season. No other club has managed both. The Hawthorns is also the highest League ground above sea level."
+    },
+    {
+     "team": "STK",
+     "title": "Nine hours against Bury",
+     "text": "In 1955 Stoke and Bury needed five matches and 9 hours 22 minutes to settle their third round tie. With replays gone, this one will be over in an afternoon."
+    }
+   ],
+   "drive": {
+    "km": 64,
+    "min": 45
+   }
+  },
+  {
+   "id": "che-mun",
+   "home": "CHE",
+   "away": "MUN",
+   "kickoff": "2027-01-10T16:30:00+00:00",
+   "tv": [
+    "TNT Sports 1",
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "Three finals, one third round",
+   "tie": "They have met in the final in 1994, 2007 and 2018. United won the first 4-0, Chelsea won the other two 1-0. Mauricio Pochettino returns to Stamford Bridge as United manager.",
+   "stories": [
+    {
+     "team": "CHE",
+     "title": "First at the new Wembley",
+     "text": "Didier Drogba's goal in 2007 won the first FA Cup final at the rebuilt Wembley. Chelsea have won the Cup eight times but lost the final again last May."
+    },
+    {
+     "team": "MUN",
+     "title": "The goal that saved Ferguson",
+     "text": "In January 1990 Alex Ferguson was under pressure when Mark Robins scored in a third round tie at Nottingham Forest. United went on to win the Cup, the first trophy of his time there. They now have 13 FA Cups."
+    }
+   ],
+   "drive": {
+    "km": 336,
+    "min": 243
+   }
+  },
+  {
+   "id": "blb-new",
+   "home": "BLB",
+   "away": "NEW",
+   "kickoff": "2027-01-11T19:30:00+00:00",
+   "tv": [
+    "TNT Sports 1",
+    "HBO Max"
+   ],
+   "free": 0,
+   "headline": "Six Cups each",
+   "tie": "Blackburn and Newcastle have both won the FA Cup six times. Neither has won it since 1955.",
+   "stories": [
+    {
+     "team": "BLB",
+     "title": "Three in a row",
+     "text": "Blackburn won the Cup in 1884, 1885 and 1886. Only the Wanderers had done that before them, and nobody has done it since."
+    },
+    {
+     "team": "NEW",
+     "title": "45 seconds",
+     "text": "Jackie Milburn headed Newcastle in front after 45 seconds of the 1955 final. It was their third Cup in five seasons, and still their last."
+    }
+   ],
+   "drive": {
+    "km": 206,
+    "min": 161
+   }
+  }
+ ]
+}

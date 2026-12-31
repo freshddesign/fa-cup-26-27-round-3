@@ -1,0 +1,78 @@
+# MORE FACTS
+# Write one fact per line, starting with "- ", under the tie it belongs to.
+#
+#   Plain fact:        - Your text here.
+#   Fact with a link:  - Your text with a [clickable link](https://www.example.com) in it.
+#   Fact for one club: - LEI: Your text here.     (shows the Leicester badge)
+#
+# A tie can have as many facts as you like. A tie with none shows no "More facts" section.
+# Lines starting with # are notes and are not shown. Do not change the names in [square brackets].
+
+[lei-wig]   # Leicester City v Wigan Athletic
+
+[sou-mil]   # Southampton v Millwall
+
+[wol-eve]   # Wolves v Everton
+
+[bfd-ars]   # Bradford City v Arsenal
+
+[sun-mid]   # Sunderland v Middlesbrough
+- SUN: The 1887 row was followed by a breakaway club in the same town, [Sunderland Albion](https://en.wikipedia.org/wiki/Sunderland_Albion_F.C.).
+
+[shr-bir]   # Shrewsbury Town v Birmingham City
+- SHR: Fred Davies and his boat even get a mention in the [Wikipedia article on coracles](https://en.wikipedia.org/wiki/Coracle).
+
+[npc-swa]   # Newport County v Swansea City
+
+[bol-bur]   # Bolton Wanderers v Burnley
+
+[ips-bou]   # Ipswich Town v Bournemouth
+
+[shu-lin]   # Sheffield United v Lincoln City
+
+[lut-por]   # Luton Town v Portsmouth
+
+[ley-chf]   # Leyton Orient v Chesterfield
+
+[bar-yor]   # Barnet v York City
+
+[blp-qpr]   # Blackpool v QPR
+
+[ful-bha]   # Fulham v Brighton
+
+[mkd-car]   # MK Dons v Cardiff City
+
+[cha-rot]   # Charlton Athletic v Rotherham United
+
+[cre-ntc]   # Crewe Alexandra v Notts County
+
+[nfo-liv]   # Nottingham Forest v Liverpool
+
+[wre-wat]   # Wrexham v Watford
+
+[avl-brc]   # Aston Villa v Bristol City
+
+[lee-cry]   # Leeds United v Crystal Palace
+- CRY: There were 117 places between Macclesfield and Palace, the biggest gap in any FA Cup upset. The match has [its own Wikipedia page](https://en.wikipedia.org/wiki/Macclesfield_2%E2%80%931_Crystal_Palace_%282026%29).
+
+[exe-mci]   # Exeter City v Manchester City
+
+[cov-brw]   # Coventry City v Barrow
+- BRW: The record crowd at Barrow's Holker Street came for this round: 16,874 against Swansea in 1954. [More about Barrow](https://en.wikipedia.org/wiki/Barrow_A.F.C.)
+
+[mns-tot]   # Mansfield Town v Tottenham Hotspur
+
+[bre-hul]   # Brentford v Hull City
+
+[gri-rea]   # Grimsby Town v Reading
+
+[nor-der]   # Norwich City v Derby County
+
+[pne-whu]   # Preston North End v West Ham United
+
+[wba-stk]   # West Brom v Stoke City
+
+[che-mun]   # Chelsea v Manchester United
+
+[blb-new]   # Blackburn Rovers v Newcastle United
+

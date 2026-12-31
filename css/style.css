@@ -127,6 +127,7 @@ h1{font:800 46px/.92 var(--f-head);margin:0}
 #map{position:absolute;inset:0;background:#dfe3e6}
 /* calmer base map so the red pins stand out */
 .leaflet-tile-pane{filter:saturate(.45) brightness(1.05)}
+.leaflet-container img.leaflet-tile{width:257px !important;height:257px !important;mix-blend-mode:normal}   /* no thin lines between tiles */
 .map-tools{position:absolute;top:12px;right:12px;z-index:800;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
 .tool{width:44px;height:44px;border-radius:10px;border:0;background:var(--navy);color:#fff;display:grid;place-items:center;box-shadow:0 3px 12px rgba(0,0,0,.4)}
 .tool-wide{width:auto;padding:0 14px 0 12px;display:flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;background:var(--red)}
@@ -158,6 +159,9 @@ h1{font:800 46px/.92 var(--f-head);margin:0}
 .z-low .pin-circle{width:34px;height:34px;border-width:2px;font-size:16px;box-shadow:0 0 0 2px var(--red),0 3px 8px rgba(0,0,0,.35)}
 .z-low .pin-label{top:36px;font-size:12px;padding:3px 5px;letter-spacing:.1px;border-radius:6px}
 .z-low .pin-t{display:none}
+.z-tiny .pin-circle{width:27px;height:27px;font-size:13px}
+.z-tiny .pin-label{display:none}
+.z-tiny .pin.is-active .pin-label{display:block;top:36px}
 .pin.is-active .pin-circle{background:var(--cyan);color:var(--navy);box-shadow:0 0 0 4px var(--navy),0 0 24px 10px rgba(0,174,239,.6)}
 .pin.is-active .pin-label{background:var(--navy)}
 .pin.is-active .pin-label{top:50px}
@@ -180,13 +184,9 @@ h1{font:800 46px/.92 var(--f-head);margin:0}
   .title-block{padding-top:10px}
   h1{font-size:32px}
   .toolbar{position:static}
-  .legend{display:none}
   .tool-wide{width:44px;padding:0;justify-content:center}
   .tool-wide span{display:none}
   .g-time{font-size:26px}
   .badge.lg{width:54px;height:54px}
-  .z-low .pin-circle{width:27px;height:27px;font-size:13px}
-  .z-low .pin-label{display:none}
-  .z-low .pin.is-active .pin-label{display:block;top:32px}
 }
 @media (max-width:760px) and (max-height:520px){:root{--sheet-h:52dvh}}

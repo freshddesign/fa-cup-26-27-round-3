@@ -1,0 +1,57 @@
+name: Update table positions and publish the map
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 6 1-11 1 *'   # once a day, 06:17 UTC, 1-11 January
+  workflow_dispatch:          # "Run workflow" button for a manual update
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Refresh table positions
+        run: node scripts/update-standings.mjs
+      - name: Fetch road lines (only the ones still missing)
+        if: ${{ !cancelled() }}
+        run: node scripts/fetch-routes.mjs
+      # The steps below still run if the feed had a problem, so the map is always published.
+      - name: Save the new positions
+        if: ${{ !cancelled() }}
+        run: |
+          git add data/standings.json data/routes.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update map data"
+          git push
+      - name: Collect the site files
+        if: ${{ !cancelled() }}
+        run: mkdir _site && cp -r index.html css js data assets _site/
+      - uses: actions/configure-pages@v6
+        if: ${{ !cancelled() }}
+      - uses: actions/upload-pages-artifact@v5
+        if: ${{ !cancelled() }}
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5
+        if: ${{ !cancelled() }}

@@ -27,10 +27,19 @@
   const TIME = { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' };
   const ordinal = (n) => { const s = ['th', 'st', 'nd', 'rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
   const mobile = () => matchMedia('(max-width:760px)').matches;
+  // Not enough room for name labels on every pin: small circles only
+  const roomy = () => { const s = map.getSize(); return !mobile() && s.x >= 860 && s.y >= 540; };
+  const tiny = () => map.getZoom() < 8.5 && (!roomy() || map.getZoom() < 6.4);
+  function sizeClasses() {
+    const el = $('#map');
+    el.classList.toggle('z-low', map.getZoom() < 8.5);
+    el.classList.toggle('z-tiny', tiny());
+    $('#legend').hidden = !roomy();
+  }
 
   let map, data, matches = [], shown = [], table = {}, facts = {}, roads = {};
   const byId = new Map(), markers = new Map(), leaders = new Map();
-  let activeId = null, filter = 'all', listScroll = 0;
+  let atStadium = false, activeId = null, filter = 'all', listScroll = 0;
   let trip = null, tourTimer = null, tourList = [], tourIdx = 0;
 
   const FILTERS = [
@@ -123,7 +132,7 @@
 
     initMap(); renderChips(); renderLegend(); renderList(); addMarkers(); wire();
     countdown(); setInterval(countdown, 30000);
-    zoomShown(false); spread();
+    zoomShown(false); sizeClasses(); spread();
   }
 
   function countdown() {
@@ -143,9 +152,10 @@
     L.tileLayer(CFG.tileUrl, { maxZoom: 19, attribution: attr }).addTo(map);
     map.on('click', () => { if (activeId) showList(); });
     map.on('zoomstart', unspread);
-    map.on('zoomend', () => { $('#map').classList.toggle('z-low', map.getZoom() < 8.5); spread(); });
+    map.on('zoomend', () => { sizeClasses(); spread(); });
     $('#map').classList.add('z-low');
-    new ResizeObserver(() => { map.invalidateSize(); spread(); }).observe($('#map'));
+    // when the frame changes size, show the whole picture again
+    new ResizeObserver(() => { map.invalidateSize(); if (!markers.size) return; if (activeId && !atStadium) fly(byId.get(activeId)); else if (!activeId) zoomShown(false); sizeClasses(); spread(); }).observe($('#map'));
   }
 
   function pinIcon(m) {
@@ -171,7 +181,7 @@
   function spread() {
     if (!markers.size) return;
     unspread();
-    const low = map.getZoom() < 8.5, small = low && mobile();
+    const low = map.getZoom() < 8.5, small = tiny();
     const W = small ? 33 : low ? 58 : 84, H = small ? 33 : low ? 51 : 70;
     const size = map.getSize();
     const P = shown.map((m) => { const p = map.latLngToContainerPoint([m.home.lat, m.home.lng]); return { m, x: p.x, y: p.y, ox: p.x, oy: p.y, fixed: m.id === activeId }; })
@@ -200,7 +210,7 @@
 
   function zoomShown(animate = true) {
     const b = L.latLngBounds(shown.map((m) => [m.home.lat, m.home.lng]));
-    const o = mobile() ? { padding: [34, 34], maxZoom: 13 } : { paddingTopLeft: [240, 60], paddingBottomRight: [80, 60], maxZoom: 13 };   // room for the legend
+    const o = !roomy() ? { padding: [34, 34], maxZoom: 13 } : { paddingTopLeft: [240, 60], paddingBottomRight: [80, 60], maxZoom: 13 };   // room for the legend
     animate ? map.flyToBounds(b, { ...o, duration: CFG.fitDuration }) : map.fitBounds(b, o);
     markPins(null);
   }
@@ -234,7 +244,7 @@
   // Moves only a little closer and stays as near to the full map as possible,
   // while both stadiums and the road between them are in view.
   function fly(m) {
-    const small = mobile(), size = map.getSize();
+    const small = !roomy(), size = map.getSize();
     const pad = small ? { l: 84, t: 62, r: 84, b: 58 } : { l: 250, t: 80, r: 100, b: 80 };   // room for the legend and buttons
     const room = L.point(pad.l + pad.r, pad.t + pad.b);
     const all = L.latLngBounds(matches.map((x) => [x.home.lat, x.home.lng]));
@@ -283,7 +293,6 @@
   }
 
   /* Button on the map: switches between the stadium and the trip view */
-  let atStadium = false;
   function stadiumBtn(on) {
     atStadium = on;
     const b = $('#btnStadium'); b.hidden = !activeId;
